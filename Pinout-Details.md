@@ -1,4 +1,4 @@
-<img src="/jgillick/ThunderPack/raw/master/images/pinout.svg?sanitize=true" alt="Pinout diagram" />
+<img src="/jgillick/ThunderPack/master/images/pinout.svg" alt="Pinout diagram" />
 
 _([png version](./images/pinout.png))_
 
