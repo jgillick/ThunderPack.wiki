@@ -15,4 +15,4 @@ Arduino is a great place to start if you're just getting started with microcontr
 * [Arduino](https://www.arduino.cc/en/Main/Software)
 * [STM32Cube Programmer](https://www.st.com/en/development-tools/stm32cubeprog.html)
 
-## All others (STM32Cube, libopencm3, ChibiOS)
+# All others (STM32Cube, libopencm3, ChibiOS)
