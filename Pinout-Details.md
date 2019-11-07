@@ -10,7 +10,7 @@ A more complete list of the functions the pins can do can be found in table 17 (
 * `USBv+` - Direct line to USB power.
 * `Batt+` - Direct line to the battery.
 * `3.3v` - The regulated 3.3v output. (300mA max)
-* `Vin` - Provided after the on/off switch and to the 3.3v regulator. Either `Batt+` or `USBv+`.
+* `Vin` - Either `Batt+` or `USBv+` (if connected), and controlled by the On/Off switch.
 
 
 ## High-power outputs
