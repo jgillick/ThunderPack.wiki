@@ -2,10 +2,10 @@ The first place to start is to get one of the [examples](/jgillick/ThunderPack/t
 
 There are examples written in a variety of libraries/environments, so what's the difference?
 
-* [Arduino](./Arduino) - A common starting place for hobbyists, artists and those new to programming hardware.
-* [ChibiOS](./ChibiOS) - A compact [real-time operating system](https://en.wikipedia.org/wiki/Real-time_operating_system) which includes threads & it's own hardware abstraction layer.
-* [LibOpenCM3](./libopencm3) - An open source and comprehensive hardware abstraction layer.
-* [STM32Cube](./STM32Cube) - The default hardware abstraction layer provided by STMicroelectronics, with quite a few lower level APIs.
+* **Arduino** - A common starting place for hobbyists, artists and those new to programming hardware.
+* **ChibiOS** - A compact [real-time operating system](https://en.wikipedia.org/wiki/Real-time_operating_system) which includes threads & it's own hardware abstraction layer.
+* **LibOpenCM3** - An open source and comprehensive hardware abstraction layer.
+* **STM32Cube** - The default hardware abstraction layer provided by STMicroelectronics, with quite a few lower level APIs.
 
 # Arduino
 
