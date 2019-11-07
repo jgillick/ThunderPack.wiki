@@ -84,4 +84,6 @@ Now run the following command:
 make flash
 ```
 
+When it's done, you should see LED1 start blinking.
+
 ⚠️ This command assumes that `dfu-conf` is installed in a standard location. If it is not, edit `Makefile` and set the `DFU_UTIL` variable to the correct program location.
