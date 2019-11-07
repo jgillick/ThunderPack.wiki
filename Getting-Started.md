@@ -20,10 +20,66 @@ Arduino is a great place to start if you're just getting started with microcontr
 
 ## Setup
 
-1. Open the [Blink.ino](https://github.com/jgillick/ThunderPack/tree/master/examples/Arduino/Blink) exmaple file in your arduino application.
-2. Select the ThunderPack board in the Tools menu:
-   * Board: Generic STM32L0 series 
-   * Board part number: ThunderPack
-   * Upload method: STM32CubeProgrammer (DFU)
+Open your Arduino application, and make the following board selections under the Tools menu:
 
-# All others (STM32Cube, libopencm3, ChibiOS)
+* Board: Generic STM32L0 series 
+* Board part number: ThunderPack
+* Upload method: STM32CubeProgrammer (DFU)
+
+<img src="https://user-images.githubusercontent.com/35894/68361520-016c4f00-00d9-11ea-856d-098a0e5d06cc.png" width="500" />
+
+## Programming
+
+1. Open the [Blink.ino](https://github.com/jgillick/ThunderPack/tree/master/examples/Arduino/Blink) exmaple file in your Arduino application.
+2. Plug your ThunderPack into your computer with a USB cable.
+3. Put the ThunderPack in bootloader mode by pressing the tactile button *while* you turn it on. (you should see LED3 & LED4 illuminate)
+4. Click Sketch > Upload
+
+Now the program will be compiled and then automatically uploaded to your ThunderPack (this might take a minute). If all goes well, and no errors occur, LED1 should start to blink.
+
+Now try some of the other examples.
+
+
+# STM32Cube, libopencm3 and ChibiOS
+
+All of these environments use standard development tools. You will need to use your computer's terminal to compile and program to your board.
+
+## Software Prerequisites 
+
+* make command
+  * Mac: Run `xcode-select --install` in your terminal.
+  * Linux: Install [build-essential](https://packages.ubuntu.com/xenial/build-essential)
+  * Windows: [make](http://gnuwin32.sourceforge.net/packages/make.htm) or via [cygwin](http://www.cygwin.com/)
+* [The ARM gcc toolchain, 7.3.1 or above](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm)
+* [dfu-util](http://dfu-util.sourceforge.net/)
+
+## Setup
+
+A couple of the environments rely on github submodules to pull in libraries. Run these commands to make sure you have them:
+
+```bash
+git submodule init
+git submodule update
+```
+
+## Compile
+
+Choose the environment you want to use (STM32Cube, Chibios or libopencm3) and navigate to the `Blink` directory for that environment in your terminal (i.e. [examples/STM32Cube/Blink/](https://github.com/jgillick/ThunderPack/tree/master/examples/STM32Cube/Blink)).
+
+Now run the following command:
+
+```bash
+make
+```
+
+## Programming
+
+Put the ThunderPack in bootloader mode by pressing the tactile button *while* you turn it on. (you should see LED3 & LED4 illuminate)
+
+Now run the following command: 
+
+```bash
+make flash
+```
+
+⚠️ This command assumes that `dfu-conf` is installed in a standard location. If it is not, edit `Makefile` and set the `DFU_UTIL` variable to the correct program location.
