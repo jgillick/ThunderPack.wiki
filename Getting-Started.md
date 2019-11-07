@@ -1,4 +1,4 @@
-The first place to start is to get one of the [examples](/jgillick/ThunderPack/tree/master/examples) running (Blink is a good first one). 
+The first place to start is to get one of the [examples](/jgillick/ThunderPack/tree/master/examples) running (Blink is a good first one).
 
 There are examples written in a variety of libraries/environments, so what's the difference?
 
@@ -11,7 +11,7 @@ There are examples written in a variety of libraries/environments, so what's the
 
 Arduino is a great place to start if you're just getting started with microcontrollers. Here's how to run the [examples](https://github.com/jgillick/ThunderPack/tree/master/examples/Arduino).
 
-## Software Prerequisites 
+## Software Prerequisites
 * [Arduino](https://www.arduino.cc/en/Main/Software)
   * Then install [STM32 Cores 1.8+](https://github.com/stm32duino/wiki/wiki/Getting-Started) in Arduino.
 * [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html)
@@ -22,7 +22,7 @@ Arduino is a great place to start if you're just getting started with microcontr
 
 Open your Arduino application, and make the following board selections under the Tools menu:
 
-* Board: Generic STM32L0 series 
+* Board: Generic STM32L0 series
 * Board part number: ThunderPack
 * Upload method: STM32CubeProgrammer (DFU)
 
@@ -37,6 +37,8 @@ Open your Arduino application, and make the following board selections under the
 3. Put the ThunderPack in bootloader mode by pressing the tactile button *while* you turn it on. (you should see LED3 & LED4 illuminate)
 4. Click Sketch > Upload
 
+![Programming Mode](./images/boolader-mode.png)
+
 Now the program will be compiled and then automatically uploaded to your ThunderPack (this might take a minute). If all goes well, and no errors occur, LED1 should start to blink.
 
 Now try some of the other examples.
@@ -46,7 +48,7 @@ Now try some of the other examples.
 
 All of these environments use standard development tools. You will need to use your computer's terminal to compile and program to your board.
 
-## Software Prerequisites 
+## Software Prerequisites
 
 * make command
   * Mac: Run `xcode-select --install` in your terminal.
@@ -78,7 +80,9 @@ make
 
 Put the ThunderPack in bootloader mode by pressing the tactile button *while* you turn it on. (you should see LED3 & LED4 illuminate)
 
-Now run the following command: 
+![Programming Mode](./images/boolader-mode.png)
+
+Now run the following command:
 
 ```bash
 make flash
