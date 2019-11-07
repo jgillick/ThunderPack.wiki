@@ -13,7 +13,7 @@ Arduino is a great place to start if you're just getting started with microcontr
 
 ## Software Prerequisites 
 * [Arduino](https://www.arduino.cc/en/Main/Software)
-  * Then install [STM32 Cores](https://github.com/stm32duino/wiki/wiki/Getting-Started) in Arduino.
+  * Then install [STM32 Cores 1.8+](https://github.com/stm32duino/wiki/wiki/Getting-Started) in Arduino.
 * [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html)
 
 ℹ️Mac users: There is a known issue with installing STM32CubeProgrammer on mac. You'll likely need to install it through your terminal application. [more info](https://community.st.com/s/question/0D50X00009XkWmr/install-stm32cubeprogrammer-on-mac-osx-fails-hangs-at-step-6-of-8)
@@ -28,9 +28,11 @@ Open your Arduino application, and make the following board selections under the
 
 <img src="https://user-images.githubusercontent.com/35894/68361520-016c4f00-00d9-11ea-856d-098a0e5d06cc.png" width="500" />
 
+⚠️ If you do not see those options, make sure that you have [STM32 Cores 1.8+](https://github.com/stm32duino/wiki/wiki/Getting-Started) setup in your Arduino.
+
 ## Programming
 
-1. Open the [Blink.ino](https://github.com/jgillick/ThunderPack/tree/master/examples/Arduino/Blink) exmaple file in your Arduino application.
+1. Open the [Blink.ino](https://github.com/jgillick/ThunderPack/tree/master/examples/Arduino/Blink) example file in your Arduino application.
 2. Plug your ThunderPack into your computer with a USB cable.
 3. Put the ThunderPack in bootloader mode by pressing the tactile button *while* you turn it on. (you should see LED3 & LED4 illuminate)
 4. Click Sketch > Upload
