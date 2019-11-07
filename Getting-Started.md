@@ -26,20 +26,20 @@ Open your Arduino application, and make the following board selections under the
 * Board part number: ThunderPack
 * Upload method: STM32CubeProgrammer (DFU)
 
-<img src="https://user-images.githubusercontent.com/35894/68361520-016c4f00-00d9-11ea-856d-098a0e5d06cc.png" width="500" />
+![Arduino Settings](./images/arduino-settings.png)
 
-⚠️ If you do not see those options, make sure that you have [STM32 Cores 1.8+](https://github.com/stm32duino/wiki/wiki/Getting-Started) setup in your Arduino.
+⚠️ If you don't see those options, make sure that you have [STM32 Cores 1.8+](https://github.com/stm32duino/wiki/wiki/Getting-Started) installed in your Arduino IDE.
 
 ## Programming
 
 1. Open the [Blink.ino](https://github.com/jgillick/ThunderPack/tree/master/examples/Arduino/Blink) example file in your Arduino application.
 2. Plug your ThunderPack into your computer with a USB cable.
-3. Put the ThunderPack in bootloader mode by pressing the tactile button *while* you turn it on. (you should see LED3 & LED4 illuminate)
+3. Put the ThunderPack in bootloader mode by pressing the tactile button *while* you turn it on. (you should see LED3 & LED4 illuminate -- see image below)
 4. Click Sketch > Upload
 
-![Programming Mode](./images/boolader-mode.png)
+Now the program will be compiled and uploaded to your ThunderPack (this might take a minute). If all goes well, and no errors occur, LED1 should start to blink.
 
-Now the program will be compiled and then automatically uploaded to your ThunderPack (this might take a minute). If all goes well, and no errors occur, LED1 should start to blink.
+![Programming Mode](./images/bootloader-mode.png)
 
 Now try some of the other examples.
 
@@ -80,7 +80,7 @@ make
 
 Put the ThunderPack in bootloader mode by pressing the tactile button *while* you turn it on. (you should see LED3 & LED4 illuminate)
 
-![Programming Mode](./images/boolader-mode.png)
+![Programming Mode](./images/bootloader-mode.png)
 
 Now run the following command:
 
@@ -88,6 +88,6 @@ Now run the following command:
 make flash
 ```
 
-When it's done, you should see LED1 start blinking.
+When it's done, you should see LED1 start to blink.
 
 ⚠️ This command assumes that `dfu-conf` is installed in a standard location. If it is not, edit `Makefile` and set the `DFU_UTIL` variable to the correct program location.
