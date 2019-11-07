@@ -13,6 +13,17 @@ Arduino is a great place to start if you're just getting started with microcontr
 
 ## Software Prerequisites 
 * [Arduino](https://www.arduino.cc/en/Main/Software)
-* [STM32Cube Programmer](https://www.st.com/en/development-tools/stm32cubeprog.html)
+  * Then install [STM32 Cores](https://github.com/stm32duino/wiki/wiki/Getting-Started) in Arduino.
+* [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html)
+
+ℹ️Mac users: There is a known issue with installing STM32CubeProgrammer on mac. You'll likely need to install it through your terminal application. [more info](https://community.st.com/s/question/0D50X00009XkWmr/install-stm32cubeprogrammer-on-mac-osx-fails-hangs-at-step-6-of-8)
+
+## Setup
+
+1. Open the [Blink.ino](https://github.com/jgillick/ThunderPack/tree/master/examples/Arduino/Blink) exmaple file in your arduino application.
+2. Select the ThunderPack board in the Tools menu:
+   * Board: Generic STM32L0 series 
+   * Board part number: ThunderPack
+   * Upload method: STM32CubeProgrammer (DFU)
 
 # All others (STM32Cube, libopencm3, ChibiOS)
