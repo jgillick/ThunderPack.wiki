@@ -7,12 +7,12 @@ Why? After stringing together countless portable LED controllers that consisted 
 
 # Features
 
-* Ultra-low-power 32-bit microcontroller ([STM32L072xx](https://www.st.com/resource/en/datasheet/stm32l072v8.pdf))
-* Integrated high-capacity 18650 lithium battery
+* 32-bit microcontroller with frequency up to 100Mhz ([STM32F11xx](https://www.st.com/resource/en/datasheet/stm32f411ce.pdf))
+* High-capacity 18650 lithium battery with integrated 500mA charger
 * 4 high-current PWM outputs (2.3A per channel!) with an LED on each for debugging.
-* 12 GPIOs, USART, I2C, SPI, USB
-* 6k EEPROM
+* Additional 12 GPIOs (USART, I2C, SPI, USB)
 * USB bootloader
 * Tactile on/off switch
 * Tactile user button with built-in debounce circuit
 * Breadboard friendly
+* Supports Arduino & CircuitPython.
