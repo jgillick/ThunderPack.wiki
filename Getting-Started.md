@@ -34,15 +34,12 @@ Open your Arduino application, and make the following board selections under the
 
 1. Open the [Blink.ino](https://github.com/jgillick/ThunderPack/tree/master/examples/Arduino/Blink) example file in your Arduino application.
 2. Plug your ThunderPack into your computer with a USB cable.
-3. Put the ThunderPack in bootloader mode by pressing the tactile button *while* you turn it on. (you should see LED3 & LED4 illuminate -- see image below)
+3. Put the ThunderPack in bootloader mode by pressing the tactile button *while* you turn it on.
 4. Click Sketch > Upload
 
 Now the program will be compiled and uploaded to your ThunderPack (this might take a minute). If all goes well, and no errors occur, LED1 should start to blink.
 
-![Programming Mode](./images/bootloader-mode.png)
-
 Now try some of the other examples.
-
 
 # STM32Cube, libopencm3 and ChibiOS
 
@@ -78,9 +75,7 @@ make
 
 ## Programming
 
-Put the ThunderPack in bootloader mode by pressing the tactile button *while* you turn it on. (you should see LED3 & LED4 illuminate)
-
-![Programming Mode](./images/bootloader-mode.png)
+Put the ThunderPack in bootloader mode by pressing the tactile button *while* you turn it on.
 
 Now run the following command:
 
