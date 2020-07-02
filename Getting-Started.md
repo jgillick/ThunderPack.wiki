@@ -3,86 +3,37 @@ The first place to start is to get one of the [examples](/jgillick/ThunderPack/t
 There are examples written in a variety of libraries/environments, so what's the difference?
 
 * **Arduino** - A common starting place for hobbyists, artists and those new to programming hardware.
-* **ChibiOS** - A compact [real-time operating system](https://en.wikipedia.org/wiki/Real-time_operating_system) which includes threads & it's own hardware abstraction layer.
-* **LibOpenCM3** - An open source and comprehensive hardware abstraction layer.
+* **CircuitPython** - A beginner friendly environment for writing programs in Python.
 * **STM32Cube** - The default hardware abstraction layer provided by STMicroelectronics, with quite a few lower level APIs.
+* **LibOpenCM3** - An open source and comprehensive hardware abstraction layer.
+* **ChibiOS** - A compact [real-time operating system](https://en.wikipedia.org/wiki/Real-time_operating_system) which includes threads & it's own hardware abstraction layer.
 
 # Arduino
 
-Arduino is a great place to start if you're just getting started with microcontrollers. Here's how to run the [examples](https://github.com/jgillick/ThunderPack/tree/master/examples/Arduino).
+Arduino is a great place to start if you're just getting started with microcontrollers. It uses a simplified programming structure with C or C++.
 
-## Software Prerequisites
-* [Arduino](https://www.arduino.cc/en/Main/Software)
-  * Then install [STM32 Cores 1.8+](https://github.com/stm32duino/wiki/wiki/Getting-Started) in Arduino.
-* [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html)
+Learn how to get started in the [Arduino examples area](https://github.com/jgillick/ThunderPack/tree/master/examples/Arduino).
 
-ℹ️Mac users: There is a known issue with installing STM32CubeProgrammer on mac. You'll likely need to install it through your terminal application. [more info](https://community.st.com/s/question/0D50X00009XkWmr/install-stm32cubeprogrammer-on-mac-osx-fails-hangs-at-step-6-of-8)
+# CircuitPython
 
-## Setup
+[CircuitPython](https://circuitpython.org/) is also a great place to start if you're just getting into microcontrollers and you have experience with scripting languages like Python.
 
-Open your Arduino application, and make the following board selections under the Tools menu:
+Learn how to get started in the [CircuitPython examples area](https://github.com/jgillick/ThunderPack/tree/master/examples/CircuitPython).
 
-* Board: Generic STM32L0 series
-* Board part number: ThunderPack
-* Upload method: STM32CubeProgrammer (DFU)
+# STM32Cube
 
-![Arduino Settings](./images/arduino-settings.png)
+STM32Cube is the name for the libraries and tools which are provided by STMicroelectronics for programming the STM32 family of chips in C or C++. Because this is the default programming API for the STM32 family of chips, there are a lot of tutorials and support online. It's also a great way to get familiar with how the chip works.
 
-⚠️ If you don't see those options, make sure that you have [STM32 Cores 1.8+](https://github.com/stm32duino/wiki/wiki/Getting-Started) installed in your Arduino IDE.
+Learn how to get started in the [STM32Cube examples area](https://github.com/jgillick/ThunderPack/tree/master/examples/STM32Cube).
 
-## Programming
+# libopencm3
 
-1. Open the [Blink.ino](https://github.com/jgillick/ThunderPack/tree/master/examples/Arduino/Blink) example file in your Arduino application.
-2. Plug your ThunderPack into your computer with a USB cable.
-3. Put the ThunderPack in bootloader mode by pressing the tactile button *while* you turn it on.
-4. Click Sketch > Upload
+libopencm3 is an opensource library for interfacing with ARM Cortex-M microcontrollers and has a lot of the same abilities and features as STM32Cube. One thing to keep in mind is the libopencm3 library API is not consistent between chips, so a program written for a SMT32F0 chip might not work for the STM32F4.
 
-Now the program will be compiled and uploaded to your ThunderPack (this might take a minute). If all goes well, and no errors occur, LED1 should start to blink.
+Learn how to get started in the [libopencm3 examples area](https://github.com/jgillick/ThunderPack/tree/master/examples/libopencm3).
 
-Now try some of the other examples.
+# ChibiOS
 
-# STM32Cube, libopencm3 and ChibiOS
+ChibiOS is a C/C++ [real-time operating system](https://en.wikipedia.org/wiki/Real-time_operating_system) with threads and a hardware abstraction layer. It can be used on its own, or with STM32Cube (however, I wouldn't recommend using it with libopencm3). This should be used if you want to have a lot of opperations executing simultaneously or if application response-time is critical. For most applications ChibiOS is overkill, but it can still be fun to play with.
 
-All of these environments use standard development tools. You will need to use your computer's terminal to compile and program to your board.
-
-## Software Prerequisites
-
-* make command
-  * Mac: Run `xcode-select --install` in your terminal.
-  * Linux: Install [build-essential](https://packages.ubuntu.com/xenial/build-essential)
-  * Windows: [make](http://gnuwin32.sourceforge.net/packages/make.htm) or via [cygwin](http://www.cygwin.com/)
-* [The ARM gcc toolchain, 7.3.1 or above](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm)
-* [dfu-util](http://dfu-util.sourceforge.net/)
-
-## Setup
-
-A couple of the environments rely on github submodules to pull in libraries. Run these commands to make sure you have them:
-
-```bash
-git submodule init
-git submodule update
-```
-
-## Compile
-
-Choose the environment you want to use (STM32Cube, Chibios or libopencm3) and navigate to the `Blink` directory for that environment in your terminal (i.e. [examples/STM32Cube/Blink/](https://github.com/jgillick/ThunderPack/tree/master/examples/STM32Cube/Blink)).
-
-Now run the following command:
-
-```bash
-make
-```
-
-## Programming
-
-Put the ThunderPack in bootloader mode by pressing the tactile button *while* you turn it on.
-
-Now run the following command:
-
-```bash
-make flash
-```
-
-When it's done, you should see LED1 start to blink.
-
-⚠️ This command assumes that `dfu-conf` is installed in a standard location. If it is not, edit `Makefile` and set the `DFU_UTIL` variable to the correct program location.
+Learn how to get started in the [ChibiOS examples area](https://github.com/jgillick/ThunderPack/tree/master/examples/ChibiOS).
