@@ -1,3 +1,5 @@
+![ThunderPack](https://raw.githubusercontent.com/jgillick/ThunderPack/master/images/product2.jpg)
+
 Welcome to getting started with the ThunderPack board. Before we get into using it, we first have to talk about some common sense things and the maximum ratings of the board.
 
 ## WARNINGS!
@@ -8,7 +10,7 @@ Welcome to getting started with the ThunderPack board. Before we get into using 
 * You CANNOT charge the battery through the VIN pin.
 * ThunderPack should NOT be used as a chew toy.
 
-ThunderPack was designed for fun and is not intended for life-supporting or business-critical applications. 
+ThunderPack was designed for fun and is not intended for life-supporting or business-critical applications.
 
 ## Maximum Ratings
 * Power Switch maximum ratings: 1A/30V (note 1)
@@ -27,6 +29,8 @@ ThunderPack was designed for fun and is not intended for life-supporting or busi
 > You might be wondering how to use the 2.3A MOSFETs if the power switch is only rated at 1A. The MOSFETS are, themselves, switches, so you can connect an LED (or another device) directly from the BATT+ pin to any of the 4 LED pins. The main power switch will control the power to the MCU and that will control switching the MOSFETs. DO NOT connect a high current device directly to VIN, 3.3v, or VUSB.
 
 # Getting Started
+
+![ThunderPack Program](https://raw.githubusercontent.com/jgillick/ThunderPack/master/images/product_running.gif)
 
 ## Inserting the battery
 Look at the diagram on the bottom of the board to see which direction to install the battery. Inserting it backward can damage the board.
