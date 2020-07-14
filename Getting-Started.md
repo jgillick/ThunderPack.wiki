@@ -1,4 +1,4 @@
-<img src="images/product1.jpg" alt="ThunderPack" width="400" />
+<img src="/jgillick/ThunderPack/wiki/images/product1.jpg" alt="ThunderPack" />
 
 Welcome to getting started with the ThunderPack board. Before we get into using it, we first have to talk about some common sense things and the maximum ratings of the board.
 
