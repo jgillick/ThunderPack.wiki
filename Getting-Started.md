@@ -1,6 +1,6 @@
 ![ThunderPack](/jgillick/ThunderPack/wiki/images/product1.jpg)
 
-Welcome to getting started with the ThunderPack board. Before we get into using it, we first have to talk about some common sense things and the maximum ratings of the board.
+Welcome to getting started with the ThunderPack board. Before we get into using it, we first have to talk about some common sense things...
 
 ## WARNINGS!
 
