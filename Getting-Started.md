@@ -1,4 +1,4 @@
-<img src="../images/product1.jpg" alt="ThunderPack" width="400" />
+<img src="images/product1.jpg" alt="ThunderPack" width="400" />
 
 Welcome to getting started with the ThunderPack board. Before we get into using it, we first have to talk about some common sense things and the maximum ratings of the board.
 
@@ -30,7 +30,7 @@ ThunderPack was designed for fun and is not intended for life-supporting or busi
 
 # Getting Started
 
-![ThunderPack Program](../images/product_running.gif)
+![ThunderPack Program](images/product_running.gif)
 
 ## Inserting the battery
 Look at the diagram on the bottom of the board to see which direction to install the battery. Inserting it backward can damage the board.
