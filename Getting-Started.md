@@ -37,7 +37,10 @@ Look at the diagram on the bottom of the board to see which direction to install
 
 The negative end of the battery should be on the USB-side, and the positive side should be on the power switch side of the board.
 
-### Running your first program
+## Running your first program
 If you purchased your board from my [Tindie Store](https://www.tindie.com/stores/jeremy/) it comes preloaded with CircuitPython installed. Just plug in the board and it should mount to your computer as a USB drive.
 
 Go to the [Programming](./Programming) section to learn about the various ways to program the device.
+
+# Build cool stuff
+I'm excited to see what you do with ThunderPack. Feel free to shoot me a line on my [Tindie Store](https://www.tindie.com/stores/jeremy/), or the [Hackaday project page](https://hackaday.io/project/161054-thunder-pack) and show me your project or ask for help.
